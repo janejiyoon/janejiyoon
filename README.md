@@ -19,7 +19,7 @@ fileds_of_interests:
 [
 "Automation",
 "AI solution",
-"Data Analytics",
+"Generative AI",
 "DevOps",
 "Cloud"
 ]
@@ -28,7 +28,7 @@ technical_background:
 [
 "Buisness Intelligence Analyst in SQL and Power BI",
 "Data Analyst in SQL, Python, AWS, Power BI and Tableau"
-"AI Engineer in SQL, Machine learning and Python"
+"AI & ERP Engineer in Python, SQL, Machine learning"
 ]
 
 currently_learning: ["Agentic AI, Cloud, Vibe Coding"]
