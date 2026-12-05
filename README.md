@@ -22,7 +22,7 @@ fields_of_interests:
 
 technical_background:
 [
-    "Business Intelligence Analyst:
+    "Business Intelligence Developer:
      SQL, Power BI",
 
     "Data Analyst:
