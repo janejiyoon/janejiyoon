@@ -10,28 +10,33 @@
 name: Jane Shin
 located_in: Amsterdam, The Netherlands 
 current_job: AI Engineer
-education:
-[
-"Self-Taught Developer and Designer",
-]
 
-fileds_of_interests:
+fields_of_interests:
 [
-"Automation",
-"AI solution",
-"Generative AI",
-"DevOps",
-"Cloud"
+    "Automation",
+    "AI Solutions",
+    "Generative AI",
+    "DevOps",
+    "Cloud"
 ]
 
 technical_background:
 [
-"Buisness Intelligence Analyst in SQL and Power BI",
-"Data Analyst in SQL, Python, AWS, Power BI and Tableau"
-"AI & ERP Engineer in Python, SQL, Machine learning"
+    "Business Intelligence Analyst:
+     SQL, Power BI",
+
+    "Data Analyst:
+     SQL, Python, AWS, Power BI, Tableau",
+
+    "AI & ERP Engineer:
+     Python,
+     SQL,
+     Machine Learning,
+     Generative AI,
+     Cloud"
 ]
 
-currently_learning: ["Agentic AI, Cloud, Vibe Coding"]
+currently_learning: ["Generative AI/RAG, Cloud"]
 2025 Goal: ["Complete three projects related to my areas of interest and learn and become proficient in Python and Vibe Coding to make what i want"]
 2026 Goal: ["Working in corporate and explore"]
 2027 Goal: ["Studying Computer Science/Analytics for master while working in corporate"]
